@@ -15,7 +15,7 @@ A personal job-search tracker built with ASP.NET Core MVC (.NET 10), Entity Fram
 - [[Architecture]]
 - [[Database-and-Security]]
 - [[Secrets]]
-- [[Deployment-CI-CD]]
+- [[Deployment and CI CD]]
 - [[Troubleshooting]]
 
 Seed data in the repository is fictional. No real employers or applications are included.
